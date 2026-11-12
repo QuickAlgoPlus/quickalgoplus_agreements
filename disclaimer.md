@@ -14,12 +14,8 @@ QUICK ALGOPLUS PRIVATE LIMITED, along with its directors, partners, officers, an
 
 Prior to subscribing to any services, investors are strongly advised to carefully read and understand all terms and conditions mentioned in the relevant client agreement. By engaging with our platform, the investor agrees that QUICK ALGOPLUS PRIVATE LIMITED and its team shall not be held liable for any risks or losses linked to any strategy, model, or advisory service offered.
 
-Trading in financial markets—including equities, derivatives, commodities, forex, and related instruments—carries substantial risk and may result in complete or greater-than-deposited capital loss. Only individuals with adequate risk capital—funds that can be lost without affecting one’s lifestyle or financial stability—should consider engaging in such activities. Past results should not be considered indicative of future performance.
+Trading in financial markets—including equities, derivatives, commodities and related instruments—carries substantial risk and may result in complete or greater-than-deposited capital loss. Only individuals with adequate risk capital—funds that can be lost without affecting one’s lifestyle or financial stability—should consider engaging in such activities. Past results should not be considered indicative of future performance.
 
 Hypothetical Performance Disclaimer
 
 Hypothetical or simulated performance results involve numerous limitations. They do not represent actual trading and may not reflect real market conditions. They are often prepared with the benefit of hindsight and cannot fully capture the financial risks associated with live trading, including emotional factors, execution delays, slippage, liquidity issues, or the investor’s ability to handle losses. Therefore, no guarantee is made that any account will achieve results similar to those shown in any hypothetical illustrations.
-
-Testimonial Disclaimer
-
-Any testimonials or feedback displayed on our website or platform represent individual experiences and may not reflect the typical outcomes of other clients. They should not be interpreted as an assurance of future success or performance.

@@ -167,7 +167,7 @@ Agreement And General Terms Of Use
 
 (a) By accessing QUICK ALGOPLUS PRIVATE LIMITED, the user accepts these terms. QUICK ALGOPLUS PRIVATE LIMITED may modify these terms anytime, effective upon posting. Continued use means acceptance of updated terms.
 
-(b) The user agrees to pay applicable fees and authorize recurring monthly payments (credit card / debit card / UPI / net banking).
+(b) The user agrees to pay applicable fees and authorize recurring payments for the billing period of the plan chosen (monthly, quarterly or half-yearly) (credit card / debit card / UPI / net banking).
 
 (c) User is responsible for confidentiality of login credentials and must notify QUICK ALGOPLUS PRIVATE LIMITED in case of loss or unauthorized access.
 
@@ -193,9 +193,7 @@ Waiver Of Liability
 
 User agrees to use QUICK ALGOPLUS PRIVATE LIMITED at their own risk and waives any claim against QUICK ALGOPLUS PRIVATE LIMITED for inaccurate or incomplete information.
 
-Maximum liability of QUICK ALGOPLUS PRIVATE LIMITED, under any circumstances, shall not exceed ₹1 (Rupee One Only).
-
-User’s only remedy for dissatisfaction is to stop using the platform.
+Nothing in these terms limits any right that the client has under applicable law, the SEBI regulations and circulars, the Refund Policy or the grievance redressal mechanism (SCORES and SMART ODR).
 
 User Subscription Fees And Renewals
 

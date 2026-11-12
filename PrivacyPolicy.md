@@ -106,7 +106,7 @@ Pages visited & navigation patterns
 
 Referral websites
 
-This information cannot identify you personally and is used for analytics, site improvements, and aggregated reporting.
+This information is used for analytics, site improvements and aggregated reporting. Some of it, such as your IP address and device identifiers, can be personal data and is handled as described in this policy.
 
 6. Cookies
 
@@ -120,7 +120,9 @@ Enable certain features
 
 Analyze traffic and usage patterns
 
-You may choose to accept or refuse cookies in your browser settings. However, refusal may limit functionality or certain services on the Site.
+Third-party tags: only if you give consent (by clicking "Accept All", or by turning on Analytics under "Manage Preferences"), the Site loads the Meta Pixel (Meta Platforms, Inc.) and the Google Ads conversion tag (Google LLC), which help us measure our advertising. They are not loaded if you choose "Reject Optional Cookies". You can change your choice at any time with the "Cookie Settings" link in the footer of every page.
+
+You may also accept or refuse cookies in your browser settings. However, refusal may limit functionality or certain services on the Site.
 
 7. Use of Collected Information
 
