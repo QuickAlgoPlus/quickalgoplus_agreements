@@ -51,6 +51,10 @@ QUICK ALGOPLUS PRIVATE LIMITED does not warrant or endorse third-party websites,
 
 QUICK ALGOPLUS PRIVATE LIMITED is not responsible for accuracy, quality, or reliability of any third-party information, products, or services linked or accessed via its platform.
 
+## Scope of the SEBI Research Analyst Terms
+
+The SEBI Research Analyst terms set out below (Annexure B and the MITC) apply only to a client who has taken a Research Analyst service from QUICK ALGOPLUS PRIVATE LIMITED under a separate written Research Analyst agreement. They do not apply to QuickAlgo+ platform subscriptions, which are a software service governed by the Refund Policy in these Terms.
+
 ## SEBI Mandatory Terms and Conditions for Research Analyst Services (Annexure B)
 
 **Source: SEBI Master Circular for Research Analysts dated 06 February 2026 (Ref. HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026), Annexure B – Minimum mandatory terms and conditions to be disclosed to clients, pages 57–59, read with para 1.12 (Disclosure of terms and conditions to the client), pages 16–17.** The SEBI circular PDF is available at quickalgoplus.in/docs/sebi-master-circular-research-analysts-06feb2026.pdf.
@@ -157,7 +161,7 @@ xii. The RA shall never ask for the client's login credentials and OTPs for the 
 
 - Subscription fees are charged only for research / software services and never for trading outcomes. No scheme of assured, guaranteed or fixed returns is offered (MITC clause vi).
 
-- The only refund a client may seek is the refund of **subscription fees** as per the Refund Policy below and SEBI's fee rules; such refund is never linked to profit or loss in trading.
+- The only refund a client may seek is the refund of **subscription fees** as per the Refund Policy below (and, for a Research Analyst service under a separate RA agreement, SEBI's fee rules); such refund is never a payment for trading losses.
 
 SERVICE AGREEMENT
 
@@ -193,7 +197,7 @@ Waiver Of Liability
 
 User agrees to use QUICK ALGOPLUS PRIVATE LIMITED at their own risk and waives any claim against QUICK ALGOPLUS PRIVATE LIMITED for inaccurate or incomplete information.
 
-Nothing in these terms limits any right that the client has under applicable law, the SEBI regulations and circulars, the Refund Policy or the grievance redressal mechanism (SCORES and SMART ODR).
+Nothing in these terms limits any right that the client has under applicable law. The SEBI Research Analyst rules, including SEBI's fee and refund rules, apply only to a Research Analyst service taken under a separate written Research Analyst agreement; QuickAlgo+ platform subscriptions are governed by the Company's Refund Policy.
 
 User Subscription Fees And Renewals
 
@@ -217,7 +221,71 @@ ____
 
 ## Refund Policy
 
-### SEBI Fee Refund Rule for Individual and HUF Clients
+### 1. Nature of the service
+
+QuickAlgo+ platform subscriptions (Monthly, Premium Monthly, Quarterly, Premium Quarterly and ALL SEGMENTS Half-Yearly) are a software service: a White Box algo trading platform in which the client builds or selects strategies, sees their rules, sets the parameters and deploys them in the client's own broker account. A platform subscription is not a research service under the SEBI (Research Analysts) Regulations, 2014. The fee, refund and other provisions that SEBI prescribes for Research Analyst services therefore do not apply to platform subscriptions. Platform subscriptions are governed only by this Refund Policy and the Company's Terms & Conditions.
+
+### 2. Research Analyst services
+
+If QUICK ALGOPLUS PRIVATE LIMITED provides a Research Analyst service to a client, it will be provided under a separate written agreement that describes it as a Research Analyst service. The fee, refund and other provisions of the SEBI (Research Analysts) Regulations, 2014 and the applicable SEBI circulars will apply to that Research Analyst service only, as set out in the section "Research Analyst Services Under a Separate RA Agreement" below.
+
+### 3. Acceptance
+
+By signing the Company's agreement or making any payment, the client confirms that the client has read, understood and accepted the Terms & Conditions, the Risk Disclosure and this Refund Policy before subscribing.
+
+### 4. When a refund will be considered
+
+A refund request will be considered only if the Company is at fault, that is, only in one of the following cases:
+
+a) the Company did not provide the set-up support or the explanation of the service that it offers;
+b) the platform did not work as described because of a fault on the Company's side;
+c) an employee or account manager of the Company made a commitment to the client that goes beyond this Policy.
+
+No refund request will be accepted for any other reason, including a change of mind, personal reasons, market conditions, trading results, or problems with the client's broker, internet connection or device.
+
+### 5. No refund after profit
+
+If the client has earned a trading profit using the platform and has made any payment to the Company after earning that profit, no part of that payment will be refunded, including in the cases listed in clause 4.
+
+### 6. Refund amount
+
+Where a refund is approved under clause 4, the refund is a percentage of the base subscription amount of the client's last active payment. The refund percentage is decided and stated in the client's agreement, or confirmed to the client in writing, at the time the client subscribes. It can be higher or lower than the example below, depending on what is agreed at that time.
+
+Example – platform (software) subscription, illustration only: if the agreed refund percentage is 25% and the base subscription amount is ₹12,585.00, the refund is 25% × ₹12,585.00 = ₹3,146.25.
+
+For a subscription paid in part payments (instalments), the percentage applies only to the base amount of the last instalment received. Instalments paid earlier are not refundable.
+
+GST, payment gateway charges and bank charges are not refundable.
+
+### 7. Trading losses
+
+Trading losses, notional losses or opportunity losses are never refundable or compensable by the Company under any circumstance. All trades are executed in the client's own broker account, through the client's own broker, under the client's control.
+
+### 8. How to request a refund
+
+The Refund Request button is available in the Client Panel → Payments section. A client may also write to info@quickalgoplus.in. Submitting a request does not mean that it is approved.
+
+### 9. Disputes
+
+If the client does not agree with the Company's decision on a refund request, the client may pursue the remedies available under law before the competent courts or forum, as stated in the Terms & Conditions.
+
+### 10. Applicability to all clients
+
+This Policy applies with effect from 15 November 2026 to all platform subscriptions of all clients, including clients who subscribed before that date and clients who subscribe on or after that date. Existing clients are informed of this Policy by email and by notice on the website on 15 November 2026. A client who does not accept this Policy may stop using the platform.
+
+### Refund Processing Time
+
+Once a refund request is approved by the Company, the refund is initiated through the payment gateway to the original payment method used by the customer.
+
+The time taken for the refunded amount to reflect in the customer's account depends on the payment gateway, the customer's bank, card issuer, UPI provider, or other financial institutions involved in processing the transaction. In most cases, the refund is credited within 1 to 4 business days; however, it may take up to 7 business days, depending on the policies and processing timelines of the respective bank or payment service provider.
+
+Please note that after the Company has successfully initiated and approved the refund, the subsequent processing and credit of the refunded amount are handled by the payment gateway and the customer's financial institution. Therefore, the Company shall not be responsible for delays caused by the payment gateway, banks, card networks, UPI providers, or any other third-party payment processors.
+
+____
+
+### Research Analyst Services Under a Separate RA Agreement
+
+**This section applies only to a client who has a separate written agreement with QUICK ALGOPLUS PRIVATE LIMITED for a Research Analyst service. It does not apply to QuickAlgo+ platform subscriptions.**
 
 **Source: SEBI Master Circular for Research Analysts dated 06 February 2026, paragraph 1.9 (Fees chargeable to clients by RAs), pages 13–14, and MITC clause (iii), page 60.** The SEBI circular PDF is available on this website at: quickalgoplus.in/docs/sebi-master-circular-research-analysts-06feb2026.pdf (also linked in the footer under Regulatory Resources).
 
@@ -231,9 +299,9 @@ Para 1.9(d): these fee-related provisions (fee limit, modes of payment, refund o
 
 **How QUICK ALGOPLUS PRIVATE LIMITED applies this:**
 
-- **Individual and HUF clients (not accredited investors):** on pre-mature termination of Research Analyst services by either side, the refund of subscription fees is calculated **only on a proportionate (pro-rata) basis for the unexpired period** of the subscription. **No breakage fee, cancellation charge or deduction from the fee is applied.** The Fixed Percentage method described below does not apply to such clients.
+- **Individual and HUF clients (not accredited investors):** on pre-mature termination of Research Analyst services by either side, the refund of the Research Analyst fee is calculated **only on a proportionate (pro-rata) basis for the unexpired period** of the subscription. **No breakage fee, cancellation charge or deduction from the fee is applied.** A refund percentage that gives less than this proportionate refund does not apply to such clients.
 
-- **Non-individual clients (companies, LLPs, partnerships) and accredited investors:** refund terms are as agreed in the client's contract, which may follow the Pro-rata or the Fixed Percentage method described below.
+- **Non-individual clients (companies, LLPs, partnerships) and accredited investors:** refund terms are as agreed in the client's contract, which may follow the pro-rata method or the refund percentage stated in the Research Analyst agreement (see "Refund percentage in the Research Analyst agreement" below).
 
 - **Statutory and third-party charges** such as GST and payment gateway charges are not part of the Research Analyst fee (para 1.9(c): "The fee limit does not include statutory charges") and are not refundable by the Company.
 
@@ -241,99 +309,15 @@ Para 1.9(d): these fee-related provisions (fee limit, modes of payment, refund o
 
 - If SEBI suspends the Company's Research Analyst registration for more than 60 days or cancels it, fees are refunded on a pro-rata basis for the period from the effective date of suspension/cancellation to the end of the subscription period (Master Circular, page 59).
 
-### Important Note
+**Example – Research Analyst service, illustration only:** an individual client pays a Research Analyst fee of ₹12,585.00 (base, excluding GST) for 30 days and stops the Research Analyst service after 10 days. The unexpired period is 20 days, so the refund is (20 ÷ 30) × ₹12,585.00 = ₹8,390.00. GST and payment gateway charges are not refunded.
 
-The refund calculations and examples below are **for illustration purposes only** and are provided solely to explain how the refund calculation works. They do **not** guarantee that the same refund amount will be approved.
+**Refund percentage in the Research Analyst agreement:** The refund method and any refund percentage for a Research Analyst service are stated in the client's Research Analyst agreement at the time the client subscribes, and can be higher or lower depending on what is agreed. For non-individual clients (companies, LLPs, partnerships) and accredited investors, the agreed percentage applies. For individual and HUF clients who are not accredited investors, the refund can never be less than the proportionate fee for the unexpired period that SEBI requires, and no breakage fee is charged.
 
-**The examples, amounts, and percentages shown on this page (including the 25% Fixed Percentage figure) are sample values given only for explanation. They are not the actual refund rate or amount applicable to your subscription. The actual refund calculation method, the actual percentage, and the actual refundable amount applicable to you will be shown only in the Company's software, i.e. in the Client Panel → Payments section, at the time you submit the refund request. In case of any difference between the examples on this page and the amount shown in the software, the amount shown in the software will apply.**
-
-The actual refund amount, if any, will be determined **only** according to the Company's Refund Policy, the refund settings active at the time the refund request is submitted, the applicable subscription plan, the applicable refund calculation method (Pro-rata for individual and HUF clients as per SEBI; Pro-rata or Fixed Percentage for non-individual clients as per contract), and the client's eligibility. The Company reserves the sole right to approve, reject, or modify any refund request after verification.
-
-Refund requests can be submitted only while the eligible subscription/service is active and within the applicable refund request period. Once the eligible subscription or service has expired, no refund request will be accepted or processed for that subscription, regardless of the payment date or payment method.
-
-For subscriptions purchased in installments, refund eligibility is determined only for the installment or service period that is active and eligible under the Company's Refund Policy at the time of the request. Expired service periods are not eligible for refunds.
-
-Where a subscription has been purchased in part payments (installments), the refund is calculated only on the last installment received from the client. Installments paid earlier are not refundable, as the service period purchased by them has already been availed. The refund request period is also counted from the payment date of that last installment, and the applicable calculation method (Pro-rata or Fixed Percentage, whichever is active at that time) is applied to that installment's base amount only.
-
-The **Refund Request** button is available in the **Client Panel → Payments** section. Only eligible clients will be able to submit a refund request. Submission of a refund request does not guarantee approval.
-
-### Refund Calculation Example
-
-**Assume the client paid ₹15,147.31**
-
-| Component | Amount | Refundable |
-| --- | --- | --- |
-| Total paid by client | ₹15,147.31 | — |
-| Base subscription amount | ₹12,585.00 | Refundable |
-| Payment gateway charge | ₹251.70 | Non-refundable |
-| GST (18%) | ₹2,310.61 | Non-refundable |
-
-____
-
-### Example 1 – Pro-rata Refund (Monthly Plan, 30 Days)
-
-- Used: **10 Days**
-- Unused: **20 Days**
-
-**Formula:** Refund = (Unused Days ÷ Total Days) × Base Subscription Amount
-
-**Calculation:** (20 ÷ 30) × ₹12,585.00 = **₹8,390.00**
-
-**Illustrative Refund Amount:** **₹8,390.00**
-
-*GST, Payment Gateway Charges, bank charges, taxes, and other applicable deductions are non-refundable.*
-
-____
-
-### Example 2 – Fixed Percentage Refund (Illustration: 25%) – Non-individual / contract clients only
-
-*This method applies only to non-individual clients and accredited investors under their contract; individual and HUF clients always receive a proportionate (pro-rata) refund with no breakage fee as per SEBI. The 25% used in this example is for illustration only and is not a fixed or guaranteed rate. If the Fixed Percentage method is active, the actual percentage will be as per the refund settings in effect at the time the refund request is submitted, and that actual percentage and refundable amount will be displayed to you in the software (Client Panel → Payments) before you submit the request.*
-
-**Formula:** Refund = Applicable Fixed Percentage (e.g. 25%) × Base Subscription Amount
-
-**Calculation:** 25% × ₹12,585.00 = **₹3,146.25**
-
-**Illustrative Refund Amount:** **₹3,146.25**
-
-*GST, Payment Gateway Charges, bank charges, taxes, and other applicable deductions are non-refundable.*
-
-____
-
-### Example 3 – Part Payment (Installment) Refund
-
-Monthly Plan of ₹12,585.00 purchased in 2 parts — Part 1: ₹6,293.00 | Part 2: ₹6,292.00
-
-- Day 1: Part 1 paid (Base ₹6,293.00)
-- Day 10: Part 2 paid (Base ₹6,292.00)
-- Day 11: Refund requested — eligible, as the refund request period is counted from the payment date of Part 2
-
-**Refundable Base Amount:** ₹6,292.00 (Part 2 only — Part 1 is not refundable, its service period has already been availed)
-
-**Pro-rata Method:** Part 2 covers Day 10 to Day 30 = 20 Days | Used: 1 Day | Unused: 19 Days
-
-**Calculation:** (19 ÷ 20) × ₹6,292.00 = **₹5,977.40**
-
-**Fixed Percentage Method (Illustration: 25%):** 25% × ₹6,292.00 = **₹1,573.00**
-
-**Illustrative Refund Amount:** **₹5,977.40 (Pro-rata) or ₹1,573.00 (Fixed Percentage, illustrated at 25%), as per the method and percentage active at that time**
-
-*GST, Payment Gateway Charges, bank charges, taxes, and other applicable deductions are non-refundable.*
-
-____
-
-### Refund Processing Time
-
-Once a refund request is approved by the Company, the refund is initiated through the payment gateway to the original payment method used by the customer.
-
-The time taken for the refunded amount to reflect in the customer's account depends on the payment gateway, the customer's bank, card issuer, UPI provider, or other financial institutions involved in processing the transaction. In most cases, the refund is credited within 1 to 4 business days; however, it may take up to 7 business days, depending on the policies and processing timelines of the respective bank or payment service provider.
-
-Please note that after the Company has successfully initiated and approved the refund, the subsequent processing and credit of the refunded amount are handled by the payment gateway and the customer's financial institution. Therefore, the Company shall not be responsible for delays caused by the payment gateway, banks, card networks, UPI providers, or any other third-party payment processors.
-
-____
+**Example – Research Analyst service for a non-individual client, illustration only:** if the Research Analyst agreement states a refund of 25% and the base fee is ₹12,585.00, the refund is 25% × ₹12,585.00 = ₹3,146.25. GST and payment gateway charges are not refunded.
 
 ### Disclaimer
 
-The examples above are provided for demonstration only and do not represent the actual refund applicable to any client. The actual refund method, percentage, and amount are calculated and displayed only in the Company's software (Client Panel → Payments). The actual refund amount may be higher, lower, or zero depending on the Company's Refund Policy, applicable deductions, subscription status, refund eligibility, and the settings in effect when the refund request is submitted. The Company's decision regarding refund eligibility and the final refundable amount shall be final and binding.
+Examples on this page are illustrations only. The actual refund, if any, is decided only under this Policy and the client's agreement. The Company's decision on a refund request is final, subject to the client's right to approach a court or forum under clause 9.
 
 Limited User License
 
