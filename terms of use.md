@@ -199,6 +199,30 @@ User agrees to use QUICK ALGOPLUS PRIVATE LIMITED at their own risk and waives a
 
 Nothing in these terms limits any right that the client has under applicable law. The SEBI Research Analyst rules, including SEBI's fee and refund rules, apply only to a Research Analyst service taken under a separate written Research Analyst agreement; QuickAlgo+ platform subscriptions are governed by the Company's Refund Policy.
 
+Mobile Application (Android & iOS) Terms
+
+These terms apply when you use the QuickAlgo+ mobile application (“App”) on Android or iOS, in addition to the rest of these Terms & Conditions, the Privacy Policy, the Risk Disclosure and the Refund Policy.
+
+(a) Licence: QUICK ALGOPLUS PRIVATE LIMITED grants you a personal, non-exclusive, non-transferable, revocable licence to install and use the App on devices you own or control, only for your own use of the QuickAlgo+ platform. You may not copy, reverse-engineer, resell, rent or misuse the App.
+
+(b) Account and security: you are responsible for your login details and for all activity under your account. Do not share your password, OTP or broker credentials. Tell us at once at info@quickalgoplus.in if you suspect unauthorised use.
+
+(c) Eligibility: you must be 18 years or older and legally able to enter into a contract in India.
+
+(d) Software only: the App is a technology platform. Trades are placed in your own broker account through your own broker, under your control. The App does not hold your funds or securities and does not guarantee any profit or return. All market risk is yours. See the Risk Disclosure.
+
+(e) Third-party stores: Google Play and the Apple App Store are only distribution channels. Apple and Google are not parties to these terms, have no obligation to provide support or maintenance for the App, and are not responsible for any claim relating to the App. Apple is a third-party beneficiary of this section and may enforce it against you.
+
+(f) Updates and availability: we may update, change or suspend the App or any feature, for example for maintenance, security, a regulatory requirement or a broker/exchange change. Some updates may be required to continue using the App. The App needs an internet connection and depends on your broker and exchange systems, which we do not control.
+
+(g) Subscription and payment: subscription fees, renewal and refunds are as stated in the “User Subscription Fees And Renewals” and “Refund Policy” sections. Where the App shows a payment page, the payment is processed by the payment method shown on it.
+
+(h) Account deletion: you may delete your account from the App (Profile → Settings → Delete Account), at https://quickalgoplus.in/delete-account or by email to info@quickalgoplus.in. Data we must keep by law is handled as described in the Privacy Policy. Deleting an account does not by itself cancel a paid subscription or create a refund.
+
+(i) Termination: we may suspend or end your access to the App as described under “Termination” below, and you may stop using the App and delete it at any time.
+
+(j) Governing law: these terms are governed by the laws of India, with the forum stated in these Terms & Conditions.
+
 User Subscription Fees And Renewals
 
 (a) All subscriptions renew automatically unless canceled 48 hours prior via email to info@quickalgoplus.in

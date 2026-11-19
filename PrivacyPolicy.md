@@ -5,20 +5,20 @@ QUICK ALGOPLUS PRIVATE LIMITED
 
 This Privacy Policy is provided in English to ensure clarity and to avoid any misinterpretation caused by translation. If you are unsure about any part of this Policy, please seek appropriate advice. If you do not agree with any section of this Policy, kindly refrain from using this website or our services.
 
-QUICK ALGOPLUS PRIVATE LIMITED (“Company”, “we”, “our”, or “us”) operates and manages the website quickalgoplus.in (“Site”). We value the privacy of every user (“you”/“user”) and are committed to protecting your personal information. This Privacy Policy explains how we collect, store, process, disclose, and safeguard the information you share with us.
+QUICK ALGOPLUS PRIVATE LIMITED (“Company”, “we”, “our”, or “us”) operates and manages the website quickalgoplus.in (“Site”) and the QuickAlgo+ mobile application for Android and iOS (“App”). In this Policy, “Services” means the Site, the App and the QuickAlgo+ platform. We value the privacy of every user (“you”/“user”) and are committed to protecting your personal information. This Privacy Policy explains how we collect, store, process, disclose, and safeguard the information you share with us.
 
-By visiting, registering on, or using the Site, you accept and consent to this Privacy Policy. If you do not agree, please discontinue using the Site.
+By visiting, registering on, or using the Site or the App, you accept and consent to this Privacy Policy. If you do not agree, please discontinue using the Site.
 
 We may update or modify this Policy at any time. Any changes will be posted on the Site, and continued use after the update will constitute your acceptance of the revised Policy.
 
 1. Location of Servers & International Data Transfer
 
-The Site is hosted on servers located in India.
+The Site and the App are hosted on servers located in India.
 If you reside outside India, your personal information may be transferred to and processed in India. By providing your information, you consent to this transfer and processing in accordance with this Privacy Policy.
 
 2. Scope of This Privacy Policy
 
-This Privacy Policy applies solely to the Site quickalgoplus.in.
+This Privacy Policy applies to the Site quickalgoplus.in and to the QuickAlgo+ App.
 It does not apply to:
 
 Any third-party websites linked from our Site
@@ -96,7 +96,7 @@ IP address
 
 Browser type
 
-Device type
+Device type, operating system and app version (App)
 
 ISP details
 
@@ -110,7 +110,7 @@ This information is used for analytics, site improvements and aggregated reporti
 
 6. Cookies
 
-Our Site uses cookies to:
+Our Site uses cookies (the App does not use browser cookies; it uses app storage and device identifiers for login, security and notifications) to:
 
 Provide a personalized browsing experience
 
@@ -185,7 +185,7 @@ If your Personal Information changes or you wish to update or delete your profil
 
 📧 info@quickalgoplus.in
 
-We will take reasonable steps to update or correct the information.
+We will take reasonable steps to update or correct the information. For deletion of your account and data, see section 16 (Account and Data Deletion).
 
 11. Children’s Privacy
 
@@ -205,3 +205,51 @@ Or use the Contact Us section on the website.
 This Privacy Policy may be updated or modified without prior notice.
 The responsibility to review the Policy periodically lies with the user.
 The "Last Updated" date will reflect the most recent revision.
+
+14. Mobile Application (Android & iOS)
+
+The QuickAlgo+ App is published on Google Play and the Apple App Store by QUICK ALGOPLUS PRIVATE LIMITED. This Policy applies to the App in the same way as it applies to the Site. In addition:
+
+Information the App collects: the account details you enter (name, mobile number, email address, KYC details you choose to submit), your subscription and payment status, the broker you connect and the strategies you create or deploy, support tickets you raise, and device information such as device model, operating system version, app version, IP address, crash logs and a device/notification token.
+
+Broker connection: broker API keys, tokens and credentials that you give for connecting your own broker account are used only to place and manage orders you have authorised through the platform. We do not hold your funds or securities. Trades are executed in your own broker account.
+
+Permissions: the App asks for a permission only to provide a feature you use, for example internet access (to reach the platform), notifications (alerts and order updates), and camera or photo/file access (only if you choose to upload a document or a support screenshot). You can withdraw any permission at any time in your device settings; the related feature may then stop working.
+
+The App asks for your consent before it collects data that is not needed to run your account, and the use of paid features does not depend on your agreeing to optional data collection. You can withdraw that consent at any time from the App settings, your device settings, or by writing to info@quickalgoplus.in. This Privacy Policy is also available inside the App (Profile → Privacy Policy) and on the Google Play and App Store listings. We do not sell your personal data, and we do not use it for advertising by third parties inside the App. The App does not access your contacts, SMS or precise location unless a feature that needs it is shown to you with a clear request first.
+
+15. Data Retention
+
+We keep your information for as long as your account is active and for the period we are required to keep it under applicable law and regulatory requirements (for example records that a SEBI-registered Research Analyst and an NSE / BSE empanelled algo provider must maintain, tax and accounting records, and records needed to handle a complaint, dispute or legal claim). When the required period ends, the information is deleted or anonymised.
+
+16. Account and Data Deletion
+
+You may ask us to delete your QuickAlgo+ account and the personal data linked to it at any time, from the App or from outside the App.
+
+Deletion means the account and its data are permanently removed; it is not a temporary deactivation or freezing of the account.
+
+a) From the App: open Profile → Settings → Delete Account and confirm. (If you cannot find this option, use the options below.)
+
+b) From the website: open https://quickalgoplus.in/delete-account and follow the steps shown there.
+
+c) By email: write from your registered email address to info@quickalgoplus.in with the subject “Delete my QuickAlgo+ account”, giving your registered mobile number and email address. We may ask you to verify your identity before we delete anything.
+
+What happens after a request: we disconnect your broker connection, stop your running strategies, and delete or anonymise your profile, contact details, device tokens, support tickets and app data. We complete the request within 30 days of verifying it, and we confirm to you by email.
+
+What we may keep: information we must keep by law or regulation, such as KYC records, agreements and consent records, payment, invoice and GST records, and records needed for a complaint, dispute, audit or fraud prevention. This information is kept only for the required period (section 15), is not used for any other purpose, and is deleted once that period ends.
+
+Deleting your account does not by itself cancel a paid subscription or create a refund. Refunds are governed only by the Refund Policy. Please cancel any active subscription before deleting your account.
+
+17. Your Rights
+
+Subject to applicable law, including the Digital Personal Data Protection Act, 2023, you may: ask for access to the personal data we hold about you; ask us to correct or update it; ask us to delete it (section 16); withdraw a consent you gave (this will not affect what we did before you withdrew it); and nominate another person to exercise these rights on your behalf if you die or become unable to. To use any of these rights, write to info@quickalgoplus.in.
+
+18. Third-Party Services in the App
+
+The App uses third-party services only to operate the platform: cloud hosting, payment gateway, SMS / email / push-notification delivery, crash reporting, and the broker APIs you choose to connect (for example Zerodha, Angel One, Dhan, Upstox). These providers receive only the data they need and are bound by confidentiality and data-protection obligations. Each of them (and any related entity that has access to your data) must give your data the same or equal protection as this Policy states. We share data with them only as this Policy and the applicable app store rules allow. Their own privacy policies apply to what they collect directly from you.
+
+19. Grievance Officer
+
+For any privacy complaint or request, contact our Grievance Officer: Rahul Singh, QUICK ALGOPLUS PRIVATE LIMITED, TT Nagar, Pipliya Kumar, DDU Nagar, Indore, Madhya Pradesh – 452010. Email: info@quickalgoplus.in. Phone: +91 83570 00107. We acknowledge a complaint promptly and aim to resolve it within 30 days.
+
+Last Updated: 19 November 2026
