@@ -171,7 +171,7 @@ Agreement And General Terms Of Use
 
 (a) By accessing QUICK ALGOPLUS PRIVATE LIMITED, the user accepts these terms. QUICK ALGOPLUS PRIVATE LIMITED may modify these terms anytime, effective upon posting. Continued use means acceptance of updated terms.
 
-(b) The user agrees to pay applicable fees and authorize recurring payments for the billing period of the plan chosen (monthly, quarterly or half-yearly) (credit card / debit card / UPI / net banking).
+(b) The user agrees to pay applicable fees for the billing period of the plan chosen (monthly, quarterly or half-yearly) (credit card / debit card / UPI / net banking).
 
 (c) User is responsible for confidentiality of login credentials and must notify QUICK ALGOPLUS PRIVATE LIMITED in case of loss or unauthorized access.
 
@@ -225,19 +225,18 @@ These terms apply when you use the QuickAlgo+ mobile application (“App”) on 
 
 User Subscription Fees And Renewals
 
-(a) All subscriptions renew automatically unless canceled 48 hours prior via email to info@quickalgoplus.in
-.
+(a) Subscriptions do not renew automatically. A new subscription period starts only when the user makes a fresh payment.
+
 (b) Subscription fees are governed solely by the Company's Refund Policy. Refunds, if any, are approved and processed only in accordance with the Refund Policy, the applicable subscription plan, the client's eligibility, and applicable deductions (GST, payment gateway charges, bank charges, and taxes are non-refundable).
 (c) User must pay all applicable fees and taxes.
-(d) User authorizes QUICK ALGOPLUS PRIVATE LIMITED to debit their payment method until revoked via email.
 
 Duration
 
-Agreement continues month-to-month unless canceled by either party.
+The subscription is valid only for the period of the plan paid for. It does not renew or continue automatically.
 
 Termination
 
-QUICK ALGOPLUS PRIVATE LIMITED may terminate access if the user violates terms, payment fails, or authorization is withdrawn.
+QUICK ALGOPLUS PRIVATE LIMITED may terminate access if the user violates terms or a payment fails.
 
 Any refund upon termination shall be governed solely by the Company's Refund Policy and shall be subject to the client's eligibility and applicable deductions.
 
