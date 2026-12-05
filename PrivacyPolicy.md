@@ -47,7 +47,7 @@ Bank account details
 
 Scanned copies of PAN, Aadhaar, Passport, or other KYC documents
 
-Trading/Investment account details and credentials
+Trading/Investment account details and, where you use the QuickAlgo+ platform, the broker API keys and tokens you provide to connect your own broker account
 
 Information submitted during account-opening, partnership inquiries, support queries, etc.
 
@@ -87,6 +87,10 @@ We collect SPDI only when necessary for providing services.
 4. Aadhaar User Consent Policy
 
 Providing Aadhaar information is voluntary and is only required if you choose to use services that legally require Aadhaar-based verification.
+
+Recording of Calls, Messages and Chats
+
+Calls, WhatsApp messages, chats, emails and other communication with our team about our services may be recorded. They are kept as records required of a SEBI-registered Research Analyst (SEBI (Research Analysts) Regulations, 2014, Regulation 25) for at least five years, and longer where a complaint, dispute or regulatory inquiry is pending.
 
 5. Collection of Non-Personal Information
 

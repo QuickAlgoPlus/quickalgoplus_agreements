@@ -17,6 +17,14 @@ The value of investments may rise or fall depending on market conditions and ext
 All necessary information required by an investor before subscribing to any service is disclosed in the relevant agreement. The investor is advised to carefully read all terms and conditions before subscribing and shall not hold QUICK ALGOPLUS PRIVATE LIMITED or its associates/employees liable for any risks or losses arising from strategies, models, or services launched or provided from time to time.
 
 
+ALGORITHMIC TRADING: ALGORITHM FAILURE AND LOSSES (NSE CIRCULAR NSE/INVG/69255)
+
+Source: NSE circular NSE/INVG/69255 dated 22 July 2025, Annexure 9 (Terms and Conditions for the API / Algo Provider facility used by the client).
+
+"The client should be aware that he/she/they will have no recourse against the Trading Member or the Exchange Grievance Redressal Mechanism for any failure of Algorithm, dysfunctional Algorithm, losses arising on account of use of such Algorithmic Software / strategies."
+
+Please read this before using any algorithmic strategy. The clause is about your broker (Trading Member) and the Exchange grievance mechanism. A complaint about the services of QUICK ALGOPLUS PRIVATE LIMITED can be raised as described on our Grievance Redressal page (quickalgoplus.in/grievance-redressal).
+
 NO RECOURSE FOR TRADING LOSSES (SEBI MITC CLAUSE viii)
 
 Source: SEBI Master Circular for Research Analysts dated 06 February 2026 (Ref. HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026; MITC originally issued vide SEBI Circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/20 dated 17 February 2025), Most Important Terms and Conditions, clause (viii), page 61. The circular PDF is available on this website at quickalgoplus.in/docs/sebi-master-circular-research-analysts-06feb2026.pdf and in the footer under Regulatory Resources.

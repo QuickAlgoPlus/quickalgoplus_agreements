@@ -8,7 +8,7 @@ IMPORTANT – PLEASE READ CAREFULLY
 
 If you receive any call, SMS, WhatsApp message, email, or any other communication claiming to be from the "Noida Branch" of QUICK ALGOPLUS PRIVATE LIMITED, please ignore it. Do not share any personal, financial, or login details and do not make any payment in response to such communication. Such communications are not authorised by the Company, and the Company shall not be responsible or liable for any loss arising from them.
 
-All official communication from the Company is made only through the channels listed on this website, i.e. info@quickalgoplus.in and +91 83570 00107. Please report any suspicious communication to info@quickalgoplus.in.
+All official communication from the Company is made only through the channels listed on this website, i.e. info@quickalgoplus.in, +91 83570 00107 and +91 96853 25060 (Sales WhatsApp). Please report any suspicious communication to info@quickalgoplus.in.
 
 Corporate Identity Names in Document:
 QUICK ALGOPLUS PRIVATE LIMITED, quickalgoplus.in
@@ -37,7 +37,7 @@ The information provided by QUICK ALGOPLUS PRIVATE LIMITED is not intended for d
 
 Performance Results
 
-Past performance shown is hypothetical, for illustration only, and carries limitations. No guarantee is made that any account will or is likely to achieve profits or losses similar to those shown. Hypothetical results have the benefit of hindsight and do not account for real-world financial risks.
+Hypothetical or past performance of any strategy carries limitations. No guarantee is made that any account will or is likely to achieve any profit or avoid any loss. Hypothetical results have the benefit of hindsight and do not account for real-world financial risks.
 
 No Warranty
 
@@ -55,11 +55,31 @@ QUICK ALGOPLUS PRIVATE LIMITED is not responsible for accuracy, quality, or reli
 
 The SEBI Research Analyst terms set out below (Annexure B and the MITC) apply only to a client who has taken a Research Analyst service from QUICK ALGOPLUS PRIVATE LIMITED under a separate written Research Analyst agreement. They do not apply to QuickAlgo+ platform subscriptions, which are a software service governed by the Refund Policy in these Terms.
 
+## Research Analyst Disclosures and Records
+
+Key SEBI rules for clients, with page images and PDFs, are on our SEBI Rules for Clients page: quickalgoplus.in/sebi-rules.
+
+### Other Business Activities and Conflict of Interest
+
+Apart from its SEBI Research Analyst registration, QUICK ALGOPLUS PRIVATE LIMITED provides the QuickAlgo+ algo trading platform and enterprise services such as website development, digital marketing and CRM / ERP software. A Research Analyst client should be aware that the Company has a commercial interest in these other services.
+
+### Records of Communication and Call Recording
+
+Records of communication with clients and prospective clients relating to research services, including emails, messages and call recordings, are maintained as required under Regulation 25 of the SEBI (Research Analysts) Regulations, 2014, for a minimum period of five years.
+
+### Centralised Fee Collection Mechanism (CeFCoM)
+
+CeFCoM is an optional mechanism, operated through BSE Limited (RAASB), under which clients can pay fees to registered Research Analysts through a designated platform. For guidance on this option, write to info@quickalgoplus.in.
+
 ## SEBI Mandatory Terms and Conditions for Research Analyst Services (Annexure B)
 
 **Source: SEBI Master Circular for Research Analysts dated 06 February 2026 (Ref. HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026), Annexure B – Minimum mandatory terms and conditions to be disclosed to clients, pages 57–59, read with para 1.12 (Disclosure of terms and conditions to the client), pages 16–17.** The SEBI circular PDF is available at quickalgoplus.in/docs/sebi-master-circular-research-analysts-06feb2026.pdf.
 
 **Important (para 1.12(b), page 16):** "RA or research entity shall ensure that neither any research service is rendered nor any fee is charged until consent is received from the client on the terms and conditions." Accordingly, QUICK ALGOPLUS PRIVATE LIMITED obtains the client's consent to these terms, the MITC below and the Investor Charter before any Research Analyst service starts or any fee is collected.
+
+### Availing the Research Services (Annexure B, clause 1)
+
+By accepting delivery of the research service, the client confirms that he/she has elected to subscribe the research service of the RA at his/her sole discretion. RA confirms that research services shall be rendered in accordance with the applicable provisions of the RA Regulations.
 
 ### 1. Obligations on RA (Annexure B, clause 2)
 
@@ -133,7 +153,7 @@ iii. RA may charge fees in advance if agreed by the client. Such advance shall n
 
 iv. Fees to RA may be paid by the client through any of the specified modes like cheque, online bank transfer, UPI, etc. Cash payment is not allowed. Optionally the client can make payments through Centralized Fee Collection Mechanism (CeFCoM) managed by BSE Limited (i.e. currently recognized RAASB).
 
-v. The RA will endeavor to promptly inform the client of any conflict of interest that may affect the services being rendered to the client.
+v. The RA is required to abide by the applicable regulations/ circulars/ directions specified by SEBI and RAASB from time to time in relation to disclosure and mitigation of any actual or potential conflict of interest. The RA will endeavor to promptly inform the client of any conflict of interest that may affect the services being rendered to the client.
 
 vi. Any assured/guaranteed/fixed returns schemes or any other schemes of similar nature are prohibited by law. No scheme of this nature shall be offered to the client by the RA.
 
@@ -169,7 +189,7 @@ This Service Agreement (“Agreement”) is between QUICK ALGOPLUS PRIVATE LIMIT
 
 Agreement And General Terms Of Use
 
-(a) By accessing QUICK ALGOPLUS PRIVATE LIMITED, the user accepts these terms. QUICK ALGOPLUS PRIVATE LIMITED may modify these terms anytime, effective upon posting. Continued use means acceptance of updated terms.
+(a) By accessing QUICK ALGOPLUS PRIVATE LIMITED, the user accepts these terms. QUICK ALGOPLUS PRIVATE LIMITED may modify these terms anytime, effective upon posting, except that any change in the voluntary clauses of the SEBI Research Analyst terms shall be preceded by a notice of 15 days. Continued use means acceptance of updated terms.
 
 (b) The user agrees to pay applicable fees for the billing period of the plan chosen (monthly, quarterly or half-yearly) (credit card / debit card / UPI / net banking).
 
